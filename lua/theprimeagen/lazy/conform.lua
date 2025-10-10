@@ -8,7 +8,8 @@ return {
                 go = { "gofmt" },
                 javascript = { "prettier" },
                 typescript = { "prettier" },
-                elixir = { "mix" }
+                elixir = { "mix" },
+                python = { "black" },
             }
         })
     end
